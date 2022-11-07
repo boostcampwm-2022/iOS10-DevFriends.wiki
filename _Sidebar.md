@@ -1,6 +1,6 @@
 ### 미팅 기록
 <details>
-<summary>🕙데일리 스크럼</summary>
+<summary>🕙 데일리 스크럼</summary>
 
 * [데일리 스크럼 1주차](데일리-스크럼-1주차)
 * [데일리 스크럼 2주차](데일리-스크럼-2주차)
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>📘스프린트 계획</summary>
+<summary>🏃 스프린트 계획</summary>
 
 * [스프린트 계획 1주차](스프린트-계획-1주차)
 * [스프린트 계획 2주차](스프린트-계획-2주차)
@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary>👥피어세션</summary>
+<summary>👥 피어세션</summary>
 
 * [피어세션 1주차](피어세션-1주차)
 * [피어세션 2주차](피어세션-2주차)
@@ -34,12 +34,12 @@
 </details>
 
 <details>
-<summary>📕회의록</summary>
+<summary>📕 회의록</summary>
 
 </details>
 
 <details>
-<summary>📗회고록</summary>
+<summary>📗 회고록</summary>
 
 * [회고록 1주차](회고록-1주차)
 * [회고록 2주차](회고록-2주차)
