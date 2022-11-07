@@ -42,32 +42,9 @@
 - 개인 회고 ( Day5 23:59 )
 
 ## 그라운드 룰 📚
-
-### 공통
-
-- 데일리 스크럼
-    
-    매일 오전 10시
-    
-- 코드 리뷰
-- 작업 시간
-    
-    코어타임에 개발하는게 좋은지 밤에 하는게 좋은지
-    
-
-### GitHub
-- [브랜치 전략](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [Commit Convention](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#commit-convention)
-- [Pull Request](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#pr)
-- [Issue](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#issue)
-
-### 
-
-### Coding Convention
-
-swift Lint
-
-[https://github.com/StyleShare/swift-style-guide](https://github.com/StyleShare/swift-style-guide) (참고)
+- [Common](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0----Common)
+- [GitHub](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git)
+- [Commit Convention](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Coding-Convention)
 
 ## 백로그
 
