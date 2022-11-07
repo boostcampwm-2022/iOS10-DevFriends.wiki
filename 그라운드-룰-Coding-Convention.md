@@ -1,2 +1,2 @@
-SwiftLint 사용
-https://github.com/StyleShare/swift-style-guide (참고)
+- SwiftLint 사용
+- https://github.com/StyleShare/swift-style-guide
