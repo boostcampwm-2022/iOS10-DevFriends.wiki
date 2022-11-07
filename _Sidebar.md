@@ -34,7 +34,7 @@
 </details>
 
 <details>
-<summary>회고록</summary>
+<summary>📗회고록</summary>
 
 * [회고록 1주차](회고록-1주차)
 * [회고록 2주차](회고록-2주차)
