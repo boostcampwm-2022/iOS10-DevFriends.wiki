@@ -34,6 +34,11 @@
 </details>
 
 <details>
+<summary>📕회의록</summary>
+
+</details>
+
+<details>
 <summary>📗회고록</summary>
 
 * [회고록 1주차](회고록-1주차)
