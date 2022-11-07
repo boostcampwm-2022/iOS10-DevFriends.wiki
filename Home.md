@@ -56,7 +56,10 @@
     
 
 ### GitHub
-
+- [브랜치 전략](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [Commit Convention](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#commit-convention)
+- [Pull Request](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#pr)
+- [Issue](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git#issue)
 - 브랜치 전략
     - master
     - feature
