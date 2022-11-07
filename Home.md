@@ -6,7 +6,7 @@
 | S018 박상현 | S027 심주미 | S034 유승원 | S037 이대현 |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| @Sanghyunn | @jumi-shim | @seungwon-yoo | @eogus4658 |
+| @Sanghyunn(https://github.com/Sanghyunn) | @jumi-shim(https://github.com/jumi-shim) | @seungwon-yoo(https://github.com/seungwon-yoo) | @eogus4658(https://github.com/eogus4658) |
 
 ## 미팅 기록
 
