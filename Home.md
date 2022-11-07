@@ -7,7 +7,7 @@
 | --- | --- | --- | --- |
 |  |  | <img src="https://user-images.githubusercontent.com/78123636/200247262-94d75ee8-a278-4813-8779-fb1bb4a9b124.png" width=150>
  |  |
-| [@Sanghyunn](https://github.com/Sanghyunn) | [@jumi-shim](https://github.com/jumi-shim) | [@seungwon-yoo](https://github.com/seungwon-yoo) | [@eogus4658](https://github.com/eogus4658) |
+|[@Sanghyunn](https://github.com/Sanghyunn)|[@jumi-shim](https://github.com/jumi-shim)|[@seungwon-yoo](https://github.com/seungwon-yoo)|[@eogus4658](https://github.com/eogus4658)|
 
 ## 미팅 기록
 
