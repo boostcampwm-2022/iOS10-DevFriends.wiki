@@ -33,7 +33,9 @@
 
 
 ### 그라운드 룰
-* [공통](그라운드-룰----Common)
-* [코딩 컨벤션](그라운드-룰-Coding-Convention)
-* [Git](그라운드-룰-Git)
+[공통](그라운드-룰----Common)
+
+[코딩 컨벤션](그라운드-룰-Coding-Convention)
+
+[Git](그라운드-룰-Git)
 
