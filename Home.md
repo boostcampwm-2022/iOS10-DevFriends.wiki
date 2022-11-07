@@ -1,4 +1,5 @@
 # Dev Friends
+<img height="100" src="https://user-images.githubusercontent.com/78123636/200255125-1e22bb1d-facc-486b-9be0-307be0944fe7.png"></img>
 > **_모두 함께 코딩해요 👩‍💻🧑‍💻👨‍💻, Dev Friends_** <br/><br/>
 > **개발기간: 2022.10 ~ 2022.12**
 
