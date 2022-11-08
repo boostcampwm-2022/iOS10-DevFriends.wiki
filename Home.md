@@ -20,7 +20,7 @@
 ### 📗 회의록 + 회고록
 | | Day1 | Day2 | Day3 | Day4 | Day5 |
 | --- | --- | --- | --- | --- | --- |
-| Week1 | [회의록](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/11-08-회의록) | --- | --- | --- | --- |
+| Week1 | --- | [회의록](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/11-08-회의록) | --- | --- | --- |
 | Week2 | --- | --- | --- | --- | --- |
 | Week3 | --- | --- | --- | --- | --- |
 | Week4 | --- | --- | --- | --- | --- |
