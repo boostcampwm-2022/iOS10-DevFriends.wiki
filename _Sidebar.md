@@ -1,5 +1,10 @@
 ### 미팅 기록
 <details>
+<summary>백로그</summary>
+
+</details>
+
+<details>
 <summary>🕙 데일리 스크럼</summary>
 
 * [데일리 스크럼 1주차](데일리-스크럼-1주차)
