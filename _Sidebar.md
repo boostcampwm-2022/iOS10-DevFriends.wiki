@@ -36,6 +36,8 @@
 <details>
 <summary>📕 회의록</summary>
 
+* [11-08 회의록](11-08-회의록)
+
 </details>
 
 <details>
