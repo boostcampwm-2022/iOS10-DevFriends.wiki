@@ -1,5 +1,5 @@
 ### 기획
-[App UI](https://www.figma.com/file/LEYVAKkou0G2AIZjid2crH/Dev-Friends-Mockup?node-id=0%3A1)
+[🔍 App UI](https://www.figma.com/file/LEYVAKkou0G2AIZjid2crH/Dev-Friends-Mockup?node-id=0%3A1)
 
 [🧾 백로그](https://www.notion.so/Backlog-168f620eaa124b44a62633c3ceb8bd2f)
 
