@@ -1,5 +1,5 @@
-### 백로그
-[🧾 백로그](https://www.notion.so/Backlog-168f620eaa124b44a62633c3ceb8bd2f)
+### 🧾 백로그
+[백로그](https://www.notion.so/Backlog-168f620eaa124b44a62633c3ceb8bd2f)
 
 ### 미팅 기록
 <details>
