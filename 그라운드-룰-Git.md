@@ -1,5 +1,5 @@
 ### 브랜치 전략
-
+<img height="100" src="https://miro.medium.com/max/689/1*xNNwhToKpgQD_awF1RM1lg.png"></img>
 
 ### Commit Convention
 
