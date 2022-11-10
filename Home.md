@@ -15,7 +15,8 @@
 - [Git](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Git)
 - [Coding Convention](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-Coding-Convention)
 
-### 💻 기술
+### 💻 데모 발표
+- [1주차 기획 공유](https://docs.google.com/presentation/d/16xuoOczCjCiZFvfZJ790oM0dg9JRVIqIykhne6rmpUw/edit#slide=id.g18814475dd7_3_5)
 
 ### 📗 회의록 + 회고록
 | | Day1 | Day2 | Day3 | Day4 | Day5 |
