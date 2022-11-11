@@ -69,7 +69,7 @@
 
 
 ### 🗣 발표
-[기획 발표](기획-발표)
+[기획 발표](https://docs.google.com/presentation/d/16xuoOczCjCiZFvfZJ790oM0dg9JRVIqIykhne6rmpUw/edit#slide=id.p)
 
 [2주차 데모 발표](2주차-데모-발표)
 
