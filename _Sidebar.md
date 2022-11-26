@@ -82,7 +82,7 @@
 
 [2주차 데모 발표](https://docs.google.com/presentation/d/1dGCUyByGtzSUgPpZOfQyxv-uUFqYY2N-i0OKJm6gcfI/edit#slide=id.g19639780f06_1_0)
 
-[3주차 데모 발표](3주차-데모-발표)
+[3주차 데모 발표](https://docs.google.com/presentation/d/1wtrwpuJn1Sek87c7L4ef7CrDc1HY3nOUv_BhCW1fqro/edit#slide=id.g19f6c365b65_0_30)
 
 [4주차 데모 발표](4주차-데모-발표)
 
