@@ -18,17 +18,6 @@
 ### 💻 데모 발표
 - [1주차 기획 공유](https://docs.google.com/presentation/d/16xuoOczCjCiZFvfZJ790oM0dg9JRVIqIykhne6rmpUw/edit#slide=id.g18814475dd7_3_5)
 
-### 📗 데일리 스크럼 + 회의록 + 회고록
-| | Day1 | Day2 | Day3 | Day4 | Day5 |
-| --- | --- | --- | --- | --- | --- |
-| Week1 | --- | [회의록](https://github.com/boostcampwm-2022/iOS10-DevFriends/wiki/11-08-회의록) | --- | --- | --- |
-| Week2 | --- | --- | --- | --- | --- |
-| Week3 | --- | --- | --- | --- | --- |
-| Week4 | --- | --- | --- | --- | --- |
-| Week5 | --- | --- | --- | --- | --- |
-| Week6 | --- | --- | --- | --- | --- |
-
-
 ### 📝 [백로그](https://www.notion.so/Backlog-168f620eaa124b44a62633c3ceb8bd2f)
 
 
