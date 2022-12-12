@@ -27,17 +27,6 @@
 </details>
 
 <details>
-<summary>👥 피어세션</summary>
-
-* [피어세션 1주차](피어세션-1주차)
-* [피어세션 2주차](피어세션-2주차)
-* [피어세션 3주차](피어세션-3주차)
-* [피어세션 4주차](피어세션-4주차)
-* [피어세션 5주차](피어세션-5주차)
-* [피어세션 6주차](피어세션-6주차)
-</details>
-
-<details>
 <summary>📕 회의록</summary>
 
 * [11-08 회의록](11-08-회의록)
@@ -72,10 +61,6 @@
 [코딩 컨벤션](그라운드-룰-Coding-Convention)
 
 [Git](그라운드-룰-Git)
-
-
-### ✏️ 기술 학습
-
 
 ### 🗣 발표
 [기획 발표](https://docs.google.com/presentation/d/16xuoOczCjCiZFvfZJ790oM0dg9JRVIqIykhne6rmpUw/edit#slide=id.p)
