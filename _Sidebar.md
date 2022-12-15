@@ -73,5 +73,5 @@
 
 [5주차 데모 발표](https://docs.google.com/presentation/d/1aamKz7i6XHzszeSVuk6_s8-uHAiTAoUAul6Os9StIog/edit#slide=id.g1accacf9ca1_1_0)
 
-[최종 데모 발표](최종-데모-발표)
+[최종 데모 발표](https://docs.google.com/presentation/d/1udictRQ-xUK8b7EaIb06wnr4IVYvkWymecY6WjubZG0/edit#slide=id.g1b6e05656ef_8_18)
 
